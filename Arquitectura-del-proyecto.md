@@ -10,7 +10,7 @@
 
 ### Modelo de información
 
-![image](https://user-images.githubusercontent.com/98656882/197370725-1b5af509-0104-40c0-ab76-3a65f8a9a8e9.png)
+![image](https://user-images.githubusercontent.com/98656882/197370917-7fe61cf2-e32d-4203-9709-fe8a4784a960.png)
 
 ### Modelo de componentes
 
