@@ -1,4 +1,4 @@
-### Estrategia de pruebas
+## Estrategia de pruebas
 [estrategia-pruebas.pdf](https://github.com/ErikBernal94/MISW-4204-Nube-AudioConverter/files/9847768/estrategia-pruebas.3.pdf)
 
 
