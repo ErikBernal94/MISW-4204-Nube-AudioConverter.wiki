@@ -1,9 +1,9 @@
-### Arquitectura de la aplicación
+### Arquitectura, conclusiones y consideraciones
 
 
 ### Estrategia de pruebas
 
 
 
-### Ejecución pruebas de estrés
+### Escenario y Pruebas de Estrés API REST y Batch
 
