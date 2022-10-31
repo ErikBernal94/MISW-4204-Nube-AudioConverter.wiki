@@ -9,3 +9,8 @@
 
 ### Escenario y Pruebas de Estrés API REST y Batch
 
+
+### Video de entrega
+
+https://uniandes-edu-co.zoom.us/rec/share/knPLYlLoBh5TumcPUdqRdoJ3IdIpNvsaL3ESEJs63VtWn1umu-NhrI9xAoYFDtGV.6Xo3C60_Z28bxDkQ
+
