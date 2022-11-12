@@ -1,1 +1,1 @@
-ffsfs
+### Estrategia de pruebas
