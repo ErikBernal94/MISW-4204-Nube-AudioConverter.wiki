@@ -1,16 +1,16 @@
 ### Arquitectura, conclusiones y consideraciones
-[Documento1 (3).pdf](https://github.com/ErikBernal94/MISW-4204-Nube-AudioConverter/files/9993946/Documento1.3.pdf)
+[Arquitectura, conclusiones y consideraciones.pdf](https://github.com/ErikBernal94/MISW-4204-Nube-AudioConverter/files/9993946/Documento1.3.pdf)
 
 
 
 ### Estrategia de pruebas
-[estrategia-pruebas (9).pdf](https://github.com/ErikBernal94/MISW-4204-Nube-AudioConverter/files/9993945/estrategia-pruebas.9.pdf)
+[estrategia-pruebas.pdf](https://github.com/ErikBernal94/MISW-4204-Nube-AudioConverter/files/9993945/estrategia-pruebas.9.pdf)
 
 
 
 ### Escenario y Pruebas de Estrés API REST y Batch
 
-[Escenario y Pruebas de Estrés API REST y Batch (6).pdf](https://github.com/ErikBernal94/MISW-4204-Nube-AudioConverter/files/9993939/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.6.pdf)
+[Escenario y Pruebas de Estrés API REST y Batch.pdf](https://github.com/ErikBernal94/MISW-4204-Nube-AudioConverter/files/9993939/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.6.pdf)
 
 
 ### Video de entrega
