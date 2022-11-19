@@ -4,8 +4,7 @@
 
 
 ### Estrategia de pruebas
-[estrategia-pruebas.pdf](https://github.com/ErikBernal94/MISW-4204-Nube-AudioConverter/files/10047903/estrategia-pruebas.11.pdf)
-
+[estrategia-pruebas.pdf](https://github.com/ErikBernal94/MISW-4204-Nube-AudioConverter/files/10048059/estrategia-pruebas.13.pdf)
 
 
 ### Escenario y Pruebas de Estrés API REST y Batch
