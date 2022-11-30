@@ -1,6 +1,7 @@
 ### Arquitectura, conclusiones y consideraciones
 
-[Arquitectura, conclusiones y consideraciones.pdf](https://github.com/ErikBernal94/MISW-4204-Nube-AudioConverter/files/10048216/Documento1.5.pdf)
+[Arquitectura, conclusiones y consideraciones.pdf](https://github.com/ErikBernal94/MISW-4204-Nube-AudioConverter/files/10127158/Documento1.7.pdf)
+
 
 
 ### Estrategia de pruebas
