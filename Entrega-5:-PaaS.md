@@ -8,7 +8,7 @@
 
 
 ### Escenario y Pruebas de Estrés API REST y Batch
-[Escenario y Pruebas de Estrés API REST y Batch (10).pdf](https://github.com/ErikBernal94/MISW-4204-Nube-AudioConverter/files/10126691/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.10.pdf)
+[Escenario y Pruebas de Estrés API REST y Batch.pdf](https://github.com/ErikBernal94/MISW-4204-Nube-AudioConverter/files/10126691/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.10.pdf)
 
 ### Video de entrega
 
