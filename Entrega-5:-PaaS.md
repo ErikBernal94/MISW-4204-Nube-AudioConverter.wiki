@@ -13,5 +13,5 @@
 
 ### Video de entrega
 
-https://uniandes-edu-co.zoom.us/rec/share/soCuUNtd7ohDsubVBK_eMMxtkgMObudCNcVfoyFAuym4YKoqHYcFVqZoAS-Blhl7.hG4QNvs-CZQ-VJOV
+https://uniandes-edu-co.zoom.us/rec/share/9XxIBGAah7eQnkvQNsIfr0CTR5xELnkHTPLpyD0Ih-oq6HE3LxnHCLr5VAObaVmB.AFyoF60mddgDqvRe
 
